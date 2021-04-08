@@ -1,1 +1,1 @@
-Welcome to Nicholas' SYS265 wiki!
+Welcome to Nicholas' SYS265 Wiki!
