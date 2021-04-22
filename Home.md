@@ -1,6 +1,6 @@
 ### Welcome to Nick's SYS-265 Wiki!
 ## Links to Each Lab:
-* [Lab00: Routing and Windows](https://github.com/Paiet/SYS265/wiki/Lab00:-Routing-and-Windows)
+* [Lab 00: Routing and Windows](https://github.com/Paiet/SYS265/wiki/Lab00:-Routing-and-Windows)
 * [Lab 01: Network Management](https://github.com/Paiet/SYS265/wiki/Lab-01:-Network-Management)
 * [Lab 02: DHCP](https://github.com/Paiet/SYS265/wiki/Lab-02:-DHCP)
 * [Lab 03: Docker](https://github.com/Paiet/SYS265/wiki/Lab-03:-Docker)
