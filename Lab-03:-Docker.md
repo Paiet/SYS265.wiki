@@ -17,7 +17,7 @@ How to configure IP address in ubuntu
 
       `ls`
 
-      `sudo nano 01-netcfg.yaml`
+      `sudo  01-netcfg.yaml`
 
        network:
         version: 2
@@ -43,17 +43,21 @@ Verify the changes by typing:
 How to change hostname
       `$sudo hostnamectl set-hostname docker01-nicholas`
 
-      `$sudo nano /etc/hosts`
+      `$sudo emacs /etc/hosts`
 
         change line 2 from ubuntu to docker01-nicholas  
       
 Edit the cloud.cfg file. #
 
-      To check if the package is installed run the following ls command :
+To check if the package is installed run the following ls command :
+      
       `$ls -l /etc/cloud/cloud.cfg`
       `$sudo vim /etc/cloud/cloud.cfg`
-        Search for preserve_hostname and change the value from false to true, Save the file and close your editor.
+        
+      Search for preserve_hostname and change the value from false to true, Save the file and close your editor.
+      
       To Verify the change #
+
       `$hostname`
 
       0n mgmt add A and PTR records
@@ -68,7 +72,7 @@ How to add a privilaged user and add group
 How to disable ssh
       $cd /etc/ssh
       $ls
-      $sudo nano sshd_config
+      $sudo emacs sshd_config
       scroll to PermitRootLogin, type no at end
       $sudo systemctl restart sshd
       $sudo systemctl status sshd
@@ -98,40 +102,43 @@ Deliverable 5
       https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04 
 
 Deliverable 6 - follow instructions in screenshot
-      $docker run --rm archlinux:latest /bin/echo "HELLO SYS265"
+
+      `$docker run --rm archlinux:latest /bin/echo "HELLO SYS265"`
 
 Deliverable 7 - follow instructions in screenshot
-      $cat /etc/lsb-release
-      $echo "Current Kernel is:$(uname -a)"
-      $docker run -it archlinux /bin/uname -a
+      `$cat /etc/lsb-release`
+      
+`$echo "Current Kernel is:$(uname -a)"`
+      `$docker run -it archlinux /bin/uname -a`
 
 Deliverable 8 -
-      $docker run --help
-      $sudo ufw enable
-      $sudo ufw allow 32768/tcp
+      `$docker run --help`
+      `$sudo ufw enable`
+      `$sudo ufw allow 32768/tcp`
       
-      $sudo lsof -i:32768
-      $netstat -tulpn
-      $sudo ufw disable
-      $sudo ufw reload
-      $sudo ufw disable
-      $sudo ufw enable
-      $netstat -tulpn
+      `$sudo lsof -i:32768`
+      `$netstat -tulpn`
+      `$sudo ufw disable`
+      `$sudo ufw reload`
+      `$sudo ufw disable`
+      `$sudo ufw enable`
+      `$netstat -tulpn`
       
-      used wrong port, correct code is...
-      $sudo ufw allow 49153/tcp
-      $sudo ufw reload
+      `used wrong port, correct code is...`
+      `$sudo ufw allow 49153/tcp`
+      `$sudo ufw reload`
       
       https://www.ibm.com/support/knowledgecenter/STXKQY_5.0.5/com.ibm.spectrum.scale.v5r05.doc/bl1adv_firewallportopenexamples.htm 
 
 Dockerized Wordpress -Follow steps in links
-      $mkdir ~/my_wordpress
-      $cd my_wordpress
-      $nano docker-compose.yml
+      `$mkdir ~/my_wordpress
+      `$cd my_wordpress
+      `$emacs docker-compose.yml
       enter text from box
-      $sudo systemctl restart docker
-      $sudo systemctl status docker
-      $ docker-compose up -d
-      go to internet and enter
+      `$sudo systemctl restart docker`
+      `$sudo systemctl status docker`
+      `$ docker-compose up -d`
+      
+go to internet and enter
 https://docs.docker.com/compose/wordpress/
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04
