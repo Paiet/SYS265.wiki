@@ -12,8 +12,9 @@ After getting them connectivity, we added PTR and A records for our three new VM
 
 We then changed the password of the user "deployer" to one we knew on the controller. If there was no such user, we created them and made sure they were a sudo user
 
-Ansible Installation on the controller
-The following are a series of commands to be issued into the command line on the controller to install ansible
+## Ansible Installation on the controller
+
+The following are a series of commands to be issued into the command line on the controller to install ansible:
 
 `$sudo apt-add-repository ppa:ansible/ansible`
 
