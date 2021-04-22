@@ -1,1 +1,0 @@
-Git & Linux SSH Script
