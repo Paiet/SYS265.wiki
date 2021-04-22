@@ -79,7 +79,11 @@ after all the install prompts, it should now say nicholas\administrator in whoam
 4. create A and PTR records for fw01, ad02, wks01, mgmt01
 
 Terms of research
+
 PowerShell
+
 vSphere
+
 Virtualization
+
 pfSense
