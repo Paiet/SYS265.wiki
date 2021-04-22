@@ -10,12 +10,12 @@
 `Install-WindowsFeature FS-DFS-Namespace -IncludeManagementTools`
 
 * More:
-  * Configuration options
-      * Domain-based
-      * Stored in Active Directory
-  * Replicate to other DCs for high availability
-      * Standalone
-      * Option when AD DS is not available
+ * Configuration options
+    * Domain-based
+    * Stored in Active Directory
+ * Replicate to other DCs for high availability
+    * Standalone
+    * Option when AD DS is not available
 * Windows Server failover cluster for high availability
 
 ## Distributed File System (DFS) Pt 2
@@ -54,11 +54,10 @@
 
 * Recover DFSR databases
   * Preserved file types
-    * Conflicted
-    * Deleted
-    * Preexisting
-* Moved to <replicated folder>\DfsrPrivate\ConflictsAndDeleted or
-  <replicated folder>\DfsrPrivate\Preexisting
+     * Conflicted
+     * Deleted
+     * Preexisting
+* Moved to <replicated folder>\DfsrPrivate\ConflictsAndDeleted or <replicated folder>\DfsrPrivate\Preexisting
 * Records files in xml manifest
      * ConflictAndDeletedManifest.xml
      * PreexistingManifest.xml
