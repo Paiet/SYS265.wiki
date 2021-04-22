@@ -1,5 +1,5 @@
 
-# SNMP on pfSense
+## SNMP on pfSense
 
 * Go to wks01, firewall gui on browser
 
@@ -17,7 +17,7 @@ Bind Interfaces: LAN
 
 Restart SNMP ♻️
 
-# nmon01
+## nmon01
 
 1. IP: `10.0.5.11`
 
