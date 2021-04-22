@@ -1,6 +1,6 @@
-## Setting up a DHCP server on windows
+# Setting up a DHCP server on windows
 
-A. Setting up a DHCP server on windows
+## Setting up a DHCP server on windows
 
   1. Log on to MGMT01 and navigate to "All Servers"
 
@@ -28,7 +28,7 @@ A. Setting up a DHCP server on windows
 
   13. You can now open the DHCP management console (on the left side panel)
 
-B. Setting up a new IP Scope
+## Setting up a new IP Scope
 
   1. Navigate to the DHCP tab, right click on MGMT01 and select "DHCP Manager"
 
