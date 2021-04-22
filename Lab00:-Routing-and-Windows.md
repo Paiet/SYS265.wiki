@@ -20,9 +20,12 @@
 * firewall config to 10.0.5.2 after you fully setup wks01
 
 ## Wks01
-Normal Windows setup, ip = 10.0.5.100 255.255.255.0, gateway and dns of 10.0.5.2, hostname set to wks01-nicholas (CHANGE DNS SETTING TO 10.0.5.5 ONCE AD IS SET UP)
-Go to 10.0.5.2 on your browser and follow the setup wizard and change only these things
-hostname: fw01-nicholas
+
+* Normal Windows setup, IP = 10.0.5.100 255.255.255.0, gateway and dns of 10.0.5.2, hostname set to wks01-nicholas (CHANGE DNS SETTING TO 10.0.5.5 ONCE AD IS SET UP)
+
+* Go to 10.0.5.2 on your browser and follow the setup wizard and change only these things 
+
+Hostname: `fw01-nicholas`
 
 Domain: `nicholas.local`
 
