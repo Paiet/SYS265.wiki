@@ -80,10 +80,10 @@ after all the install prompts, it should now say nicholas\administrator in whoam
 
 Terms of research
 
-PowerShell
+* PowerShell
 
-vSphere
+* vSphere
 
-Virtualization
+* Virtualization
 
-pfSense
+* pfSense
