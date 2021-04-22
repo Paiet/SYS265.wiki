@@ -8,6 +8,6 @@
 * 
 * 
 * [Lab 07: Git & Linux SSH Script](https://github.com/Paiet/SYS265/wiki/Lab-07:-Git-&-Linux-SSH-Script)
-* [Lab 09: Automation With Ansible](https://github.com/Paiet/SYS265/wiki/Lab-08:-Automation-With-Ansible)
+* [Lab 08: Automation With Ansible](https://github.com/Paiet/SYS265/wiki/Lab-08:-Automation-With-Ansible)
 * [Lab 09: CentHat (AKA: CentOS8)](https://github.com/Paiet/SYS265/wiki/Lab-09:-CentHat-(AKA:-CentOS8))
 * [Lab 11: AD GPO](https://github.com/Paiet/SYS265/wiki/Lab11:-AD-GPO)
