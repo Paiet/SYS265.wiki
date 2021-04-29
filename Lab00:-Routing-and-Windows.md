@@ -79,7 +79,7 @@ After all the install prompts, it should now say `nicholas\administrator` after 
 
 3. create reverse lookup zone for 10.0.5
 
-4. create A and PTR records for fw01, ad02, wks01, mgmt01
+4. create A and PTR records for fw01, ad01, wks01, mgmt01
 
 ## Terms of research
 
