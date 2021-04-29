@@ -35,7 +35,7 @@ Uncheck `block RFC1918 Private Networks`
 
 ## AD02 - Server Core
 
-Change admin password and once you are in set these settings using `sconfig`
+### Change admin password and once you are in set these settings using `sconfig`
 
 IP: `10.0.5.5`
 
@@ -49,7 +49,7 @@ Make sure updates are set to `manual windows update`
 
 Preferred DNS `10.0.5.2` (make sure you change to 10.0.5.5 once you get all set up)
 
-### after reboot, type the following commands in a command line window`
+### After reboot, type the following commands in a command line window`
 
 `powershell`
 
