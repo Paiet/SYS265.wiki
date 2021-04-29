@@ -49,7 +49,7 @@ Make sure updates are set to `manual windows update`
 
 Preferred DNS `10.0.5.2` (make sure you change to 10.0.5.5 once you get all set up)
 
-### After reboot, type the following commands in a command line window`
+### After reboot, type the following commands in a command line window
 
 `powershell`
 
@@ -57,7 +57,7 @@ Preferred DNS `10.0.5.2` (make sure you change to 10.0.5.5 once you get all set 
 
 `Install-ADDSForest -DomainName nicholas.local`
 
-After all the install prompts, it should now say `nicholas\administrator` after executing a whoami`
+After all the install prompts, it should now say `nicholas\administrator` after executing a `whoami` in a command line window
 
 ## MGMT01
 
