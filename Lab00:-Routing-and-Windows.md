@@ -57,7 +57,7 @@ Preferred DNS `10.0.5.2` (make sure you change to 10.0.5.5 once you get all set 
 
 `Install-ADDSForest -DomainName nicholas.local`
 
-after all the install prompts, it should now say nicholas\administrator in whoami`
+After all the install prompts, it should now say `nicholas\administrator` after executing a whoami`
 
 ## MGMT01
 
@@ -81,7 +81,7 @@ after all the install prompts, it should now say nicholas\administrator in whoam
 
 4. create A and PTR records for fw01, ad02, wks01, mgmt01
 
-Terms of research
+## Terms of research
 
 * PowerShell
 
