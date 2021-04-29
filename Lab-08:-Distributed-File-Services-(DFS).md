@@ -8,8 +8,8 @@ You may pick your own open LAN based IP addresses for these systems.
 1. type sconfig
 2. type 1
 3.   type d (for domain)
-4.     Domain Name: sarah.local
-5.     Specify an authorized domain/user: sarah.fornaldes-adm
+4.     Domain Name: nicholas.local
+5.     Specify an authorized domain/user: nicholas.martel-adm
 6.     Click No
 7.     Click Yes
 8. type 2
@@ -29,8 +29,8 @@ Open DFS2 box
 2. type sconfig
 3. type 1
 4.   type d (for domain)
-5.     Domain Name: sarah.local
-6.     Specify an authorized domain/user: sarah.fornaldes-adm
+5.     Domain Name: nicholas.local
+6.     Specify an authorized domain/user: nicholas.martel-adm
 7.     Click No
 8.     Click Yes
 9. type 2
