@@ -8,7 +8,7 @@
 * [Lab 05: Git & Linux SSH Script](https://github.com/Paiet/SYS265/wiki/Lab-05:-Git-&-Linux-SSH-Script)
 * [Lab 06: Automation With Ansible](https://github.com/Paiet/SYS265/wiki/Lab-06:-Automation-With-Ansible)
 * [Lab 07: CentHat (AKA: CentOS8)](https://github.com/Paiet/SYS265/wiki/Lab-07:-CentHat-(AKA:-CentOS8))
-* [Lab 08: File Services (FS)](https://github.com/Paiet/SYS265/wiki/Lab-08:-File-Services-(FS))
+* [Lab 08: Distributed File Services (DFS)](https://github.com/Paiet/SYS265/wiki/Lab-08:-File-Services-(FS))
 * [Lab 09: AD GPO](https://github.com/Paiet/SYS265/wiki/Lab-09:-AD-GPO)
 ## Links to the Projects:
 * [Project 01: Network Management](https://github.com/Paiet/SYS265/wiki/Lab-01:-Network-Management)
