@@ -73,7 +73,7 @@ After all the install prompts, it should now say `nicholas\administrator` after 
 
 `ad ds and ad lds tools, dhcp and dns server tools and file service tools`
 
-1. Add ad02 to list of managed servers
+1. Add ad01 to list of managed servers
 
 2. add the domain user and domain admin with nicholas
 
