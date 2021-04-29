@@ -1,7 +1,53 @@
+## Prerequisites
+There are two new Server Core 2019 VMs in your environment. They need to be properly networked, joined to your domain, and viewable via MGMT01. 
+You may pick your own open LAN based IP addresses for these systems.
+
+* On DFS1 and DFS2 click edit and change Network Adapter 1 from WAN to LAN
+* Open DFS1 box
+* change password
+1. type sconfig
+2. type 1
+3.   type d (for domain)
+4.     Domain Name: sarah.local
+5.     Specify an authorized domain/user: sarah.fornaldes-adm
+6.     Click No
+7.     Click Yes
+8. type 2
+9.     Computer Name: dfS1-yourname
+10. type 8
+11. type 1
+12.   type 1
+13.     type s (for static)
+14.     IP:  10.0.5.16
+15.     Subnet mask: 255.255.255.0
+16.     Gateway: 10.0.5.2
+17.   type 2
+18.     Preferred DNS: 10.0.5.5
+
+Open DFS2 box
+1. change password
+2. type sconfig
+3. type 1
+4.   type d (for domain)
+5.     Domain Name: sarah.local
+6.     Specify an authorized domain/user: sarah.fornaldes-adm
+7.     Click No
+8.     Click Yes
+9. type 2
+10.     Computer Name: dfS2-yourname
+11. type 8
+12. type 1
+13.   type 1
+14.     type s (for static)
+15.     IP:  10.0.5.17
+16.     Subnet mask: 255.255.255.0
+17.     Gateway: 10.0.5.2
+18.   type 2
+19.     Preferred DNS: 10.0.5.5
 ## Setting up the Shares
 ### Setting up network architecture on File System Nodes
 * Network and domain join all your File System Nodes
-* Run /Windows/System32/en-US/owershell.exe
+* Run /Windows/System32/en-US/powershell.exe
   * You may need to cd to /Windows/System32/en-US/ and then run powershell.exe
 ### Setting up management server
 * Install all the File Services Tools on your management Server. This is located under the Features tab in the Add Roles and Features Wizard.
